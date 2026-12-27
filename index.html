@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="A small playful greeting page made with a little thought.">
+  <title>Hi There! — A Little Note</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Pacifico&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar" aria-label="Main navigation">
+    <div class="brand">little note ✿</div>
+    <button class="music-btn" id="musicButton" type="button" aria-pressed="false">
+      ♫ Play a little music
+    </button>
+  </nav>
+
+  <main>
+    <!-- 1. WELCOME -->
+    <section class="hero container">
+      <span class="decor decor-one" aria-hidden="true">✿</span>
+      <span class="decor decor-two" aria-hidden="true">✦</span>
+      <span class="decor decor-three" aria-hidden="true">☁</span>
+      <span class="decor decor-four" aria-hidden="true">☆</span>
+
+      <div class="hero-content">
+        <div class="hero-label">A tiny page, just because ✨</div>
+        <div class="hero-art" aria-hidden="true">😎</div>
+        <div class="eyebrow">A little note</div>
+        <h1>Hi Naa!<br><span class="accent">A Small Page for You</span></h1>
+        <p class="hero-text">
+          Just a little something I put together. Nothing fancy,
+          just a simple greeting and a few things I'd like to share.
+        </p>
+        <button class="primary-btn" type="button" onclick="goTo('littleNote')">
+          Let's take a look! ↓
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. MESSAGE -->
+    <section class="container reveal" id="littleNote">
+      <div class="section-heading">
+        <div class="eyebrow">Page 01 · A small note</div>
+        <h2>A Small <span class="accent">Note</span></h2>
+        <p>A short message. No long speech, promise! 🙂✌️</p>
+      </div>
+
+      <article class="paper">
+        <div class="paper-top" aria-hidden="true"> 😶‍🌫️</div>
+        <p>Hai!</p>
+        <p>
+          Ada sedikit hal yang ingin aku sampaikan melalui halaman sederhana ini.
+        </p>
+        <p>
+          Senang rasanya bisa berkenalan dan sesekali berbagi cerita dengan kamu Naa.
+          I think, setiap perkenalan selalu punya cerita menariknya masing-masing.
+        </p>
+        <p>
+          Jadi, aku membuat halaman kecil ini sebagai bentuk sapaan sederhana.
+        </p>
+        <p>
+          Nggak ada maksud khusus atau sesuatu yang serius.
+          <em>Just a little way to say hello</em> and hopefully share some interesting conversations.
+        </p>
+        <p>
+          Semoga kamu suka dengan halaman kecil ini. Have a nice day! 😊
+        </p>
+        <div class="signature">Made with a little thought and interesting ✿</div>
+      </article>
+    </section>
+
+    
+<!-- INTERACTIVE PREFERENCES -->
+<section class="container reveal" id="questions">
+
+  <div class="section-heading">
+    <div class="eyebrow">Page 02 · Random corner</div>
+    <h2>A Few Things <span class="accent">About You</span></h2>
+    <p>
+      Let's discover your preferences!
+      Pilih yang sesuai dengan selera kamu. 😊
+    </p>
+  </div>
+
+  <form id="preferencesForm">
+
+    <!-- NAME -->
+    <div class="preference-name">
+      <label for="displayName">Your name (optional)</label>
+      <input
+        type="text"
+        id="displayName"
+        maxlength="80"
+        placeholder="Nama atau nama panggilan..."
+      >
+
+    <!-- WHATSAPP CONTACT -->
+    <div class="preference-name contact-field">
+
+      <label for="contactWhatsapp">
+      📱 Your WhatsApp Number
+      <span class="optional">(Optional)</span>
+    </label>
+
+    <input
+    type="tel"
+    id="contactWhatsapp"
+    name="contactWhatsapp"
+    maxlength="20"
+    placeholder="Contoh: 081234567890"
+    autocomplete="tel"
+  >
+  <p class="contact-hint">
+    Kalau berkenan, boleh tinggalkan nomor WhatsApp
+    kamu supaya kita bisa tetap terhubung.
+    Boleh dikosongkan jika belum nyaman. 😊
+  </p>
+
+</div>
+
+    </div>
+
+    <div class="preferences-grid">
+
+      <!-- MUSIC -->
+      <fieldset class="preference-card">
+        <legend>🎵 Music</legend>
+
+        <div class="preference-groups">
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="Pop">
+                <span>Pop</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="R&B">
+                <span>R&B</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="Indie">
+                <span>Indie</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="K-pop">
+                <span>K-pop</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="Rock">
+                <span>Rock</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="Jazz">
+                <span>Jazz</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="Acoustic">
+                <span>Acoustic</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Suka" value="Dangdut">
+                <span>Dangdut</span>
+              </label>
+
+            </div>
+          </div>
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kurang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="Pop">
+                <span>Pop</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="R&B">
+                <span>R&B</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="Indie">
+                <span>Indie</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="K-pop">
+                <span>K-pop</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="Rock">
+                <span>Rock</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="Jazz">
+                <span>Jazz</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="Acoustic">
+                <span>Acoustic</span>
+              </label>
+
+              <label class="choice">
+                <input type="checkbox" data-category="Music" data-kind="Kurang suka" value="Dangdut">
+                <span>Dangdut</span>
+              </label>
+
+            </div>
+          </div>
+
+        </div>
+      </fieldset>
+
+
+      <!-- FOOD -->
+      <fieldset class="preference-card">
+        <legend>🍜 Food</legend>
+
+        <div class="preference-groups">
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Pedas"><span>Pedas</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Manis"><span>Manis</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Gurih"><span>Gurih</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Seafood"><span>Seafood</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Sayuran"><span>Sayuran</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Fast food"><span>Fast food</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Makanan tradisional"><span>Traditional</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Suka" value="Makanan berkuah"><span>Berkuah</span></label>
+
+            </div>
+          </div>
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kurang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Pedas"><span>Pedas</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Manis"><span>Manis</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Gurih"><span>Gurih</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Seafood"><span>Seafood</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Sayuran"><span>Sayuran</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Fast food"><span>Fast food</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Makanan tradisional"><span>Traditional</span></label>
+              <label class="choice"><input type="checkbox" data-category="Food" data-kind="Kurang suka" value="Makanan berkuah"><span>Berkuah</span></label>
+
+            </div>
+          </div>
+
+        </div>
+      </fieldset>
+
+
+      <!-- MOVIES -->
+      <fieldset class="preference-card">
+        <legend>🎬 Movies</legend>
+
+        <div class="preference-groups">
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Comedy"><span>Comedy</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Action"><span>Action</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Drama"><span>Drama</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Horror"><span>Horror</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Romance"><span>Romance</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Sci-fi / Fantasy"><span>Sci-fi</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Anime"><span>Anime</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Suka" value="Documentary"><span>Documentary</span></label>
+
+            </div>
+          </div>
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kurang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Comedy"><span>Comedy</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Action"><span>Action</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Drama"><span>Drama</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Horror"><span>Horror</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Romance"><span>Romance</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Sci-fi / Fantasy"><span>Sci-fi</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Anime"><span>Anime</span></label>
+              <label class="choice"><input type="checkbox" data-category="Movies" data-kind="Kurang suka" value="Documentary"><span>Documentary</span></label>
+
+            </div>
+          </div>
+
+        </div>
+      </fieldset>
+
+
+      <!-- WEEKEND -->
+      <fieldset class="preference-card">
+        <legend>🌤️ Weekend</legend>
+
+        <div class="preference-groups">
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Istirahat di rumah"><span>Stay at home</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Nongkrong di kafe"><span>Cafe</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Jalan-jalan"><span>Traveling</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Alam / outdoor"><span>Nature</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Olahraga"><span>Sports</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Menonton film / series"><span>Watching</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Hobi / me time"><span>Me time</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Suka" value="Bertemu teman / keluarga"><span>Hangout</span></label>
+
+            </div>
+          </div>
+
+          <div class="preference-group">
+            <p class="preference-group-title">Yang kurang kamu suka</p>
+            <div class="choice-list">
+
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Istirahat di rumah"><span>Stay at home</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Nongkrong di kafe"><span>Cafe</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Jalan-jalan"><span>Traveling</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Alam / outdoor"><span>Nature</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Olahraga"><span>Sports</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Menonton film / series"><span>Watching</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Hobi / me time"><span>Me time</span></label>
+              <label class="choice"><input type="checkbox" data-category="Weekend" data-kind="Kurang suka" value="Bertemu teman / keluarga"><span>Hangout</span></label>
+
+            </div>
+          </div>
+
+        </div>
+      </fieldset>
+
+    </div>
+
+    <!-- EXTRA NOTES -->
+    <div class="preference-extra">
+      <label for="extraNotes">
+        Anything else? (Optional) ✏️
+      </label>
+      <textarea
+        id="extraNotes"
+        rows="3"
+        maxlength="500"
+        placeholder="Hal lain yang kamu suka atau kurang suka...">
+      </textarea>
+    </div>
+
+    <div class="preference-submit">
+      <p>
+        Pick as many as you like. You can also skip anything
+        you're not comfortable sharing. 😊
+      </p>
+
+      <button class="primary-btn" type="submit">
+        Send My Answers to WhatsApp ↗
+      </button>
+
+      <div
+        class="preference-status"
+        id="preferenceStatus"
+        role="status"
+        aria-live="polite">
+      </div>
+
+      <p class="preference-note">
+        Jawaban akan dirangkum menjadi pesan WhatsApp.
+        Kamu bisa memeriksanya terlebih dahulu sebelum mengirim.
+        Website ini tidak menyimpan jawabanmu.
+      </p>
+    </div>
+
+  </form>
+
+</section>
+
+    <!-- 5. CLOSING -->
+    <section class="container closing reveal">
+      <div class="closing-art" aria-hidden="true">🪁</div>
+      <div class="eyebrow">End of this little page</div>
+      <h2>That's All <span class="accent">for Now!</span></h2>
+      <p>
+        Terima kasih sudah meluangkan waktu untuk melihat halaman sederhana ini.
+        Semoga harimu menyenangkan dan semoga ada banyak hal baik datang hari ini.
+      </p>
+      <p class="closing-last">Have a nice day! 👋</p>
+    </section>
+  </main>
+
+  <footer>
+    A small page, made with a little thought and interesting ✿<br>
+    © <span id="year"></span>
+  </footer>
+
+  <script src="script.js" defer></script>
+  <audio id="bgMusic" src="music.mp3" loop preload="none"></audio>
+</body>
+</html>
